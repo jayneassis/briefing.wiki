@@ -1,4 +1,5 @@
 1- Qual o nome da empresa?
+emprega cabo verde
 
 2- Qual o segmento da empresa?
 
