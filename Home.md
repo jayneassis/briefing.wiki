@@ -5,9 +5,9 @@
 * Divulgação de vagas de emprego
 
 3- Qual o publico alvo da empresa?
-* 
+* Residentes da cidade que estão buscando emprego ou oportunidades de estágio.
 
-4- O projeto se refere a (1)site,(2)sistema ou(3)aplicativo? ou todos?
+4- O projeto se refere a (1)site,(2)sistema ou (3)aplicativo? ou todos?
 
 5- A empresa possui Marca ou Manual de identidade visual?
 
