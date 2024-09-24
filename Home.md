@@ -5,7 +5,7 @@
 * Divulgação de vagas de emprego.
 
 3- Qual o publico alvo da empresa?
-* Residentes da cidade que estão buscando emprego ou oportunidades de estágio.
+* Residentes da cidade que estão buscando emprego ou oportunidades de estágio, empresas que necessitam de funcionários.
 
 4- O projeto se refere a (1)site,(2)sistema ou (3)aplicativo? ou todos?
 * Site.
